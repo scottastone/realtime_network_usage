@@ -1,0 +1,7 @@
+services:
+  net-monitor:
+    build: .
+    container_name: net-monitor
+    network_mode: "host"
+    ports:
+      - "8666:8666"
