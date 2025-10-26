@@ -38,8 +38,6 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🛜 Real-Time Network Monitor")
-
 # --- Interface Selection ---
 available_interfaces = get_available_interfaces()
 if not available_interfaces:
@@ -101,7 +99,7 @@ smoothing_window = st.sidebar.slider(
     "Smoothing Window",
     min_value=1,  # 1 means no smoothing
     max_value=30,
-    value=5,  # Default to a 5-point moving average
+    value=1,  # Default to a 5-point moving average
     step=1,
     help="Set the window for a rolling average to smooth the graph. 1 = no smoothing."
 )
